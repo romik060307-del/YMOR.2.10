@@ -1,0 +1,33 @@
+PETUNJUK UPLOAD YMOR V3.4 KE GITHUB TANPA UPLOAD FOLDER
+
+DI ROOT REPOSITORY GITHUB, CUKUP ADA 2 ITEM:
+1) .github/workflows/build-apk.yml
+2) Ymor-Android-Project.zip
+
+CARA MEMASUKKAN WORKFLOW:
+1. Buka repository GitHub.
+2. Klik Add file > Create new file.
+3. Pada nama file, ketik persis: .github/workflows/build-apk.yml
+   GitHub akan membuat folder .github dan workflows secara otomatis.
+4. Buka file build-apk.yml dari paket ini menggunakan Notepad.
+5. Salin seluruh isinya, tempel di editor GitHub, lalu Commit changes.
+
+CARA MEMASUKKAN PROJECT:
+1. Di halaman utama repository, klik Add file > Upload files.
+2. Klik choose your files (tidak perlu drag-and-drop).
+3. Pilih file Ymor-Android-Project.zip dari paket ini.
+4. Tunggu upload selesai, lalu Commit changes.
+
+BUILD APK:
+1. Buka tab Actions.
+2. Pilih Build Ymor APK.
+3. Jika belum berjalan otomatis, pilih Run workflow.
+4. Setelah berhasil, buka hasil workflow dan unduh Artifact Ymor-Android-APK.
+
+PENTING:
+- Upload Ymor-Android-Project.zip apa adanya; jangan upload ZIP paket luar.
+- Jangan membuat folder/source Android satu per satu.
+- Jangan mengubah nama Ymor-Android-Project.zip.
+- Workflow ini mencari dan mengekstrak ZIP tersebut secara otomatis.
+- Branch pemicu otomatis adalah main atau master. Untuk branch lain, gunakan Run workflow.
+- File source project ini bukan APK; APK dibuat oleh GitHub Actions.
